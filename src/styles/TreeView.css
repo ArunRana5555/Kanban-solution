@@ -1,0 +1,195 @@
+.tree-view {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.tree-header {
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.tree-header h2 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.tree-node {
+  margin: 2px 0;
+}
+
+.node-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 6px;
+  min-height: 40px;
+}
+
+.node-row:hover {
+  background-color: #f1f5f9;
+}
+
+.node-content {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 8px;
+}
+
+.expand-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #475569;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+}
+
+.expand-btn:hover {
+  background: #e2e8f0;
+}
+
+.expand-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.expand-placeholder {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+}
+
+.node-name {
+  font-size: 15px;
+  color: #334155;
+  padding: 4px 8px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.node-name:hover {
+  background-color: #e2e8f0;
+  cursor: pointer;
+}
+
+.folder-icon,
+.file-icon {
+  display: flex;
+  align-items: center;
+  font-size: 18px;
+}
+
+.folder-icon {
+  color: #f59e0b;
+}
+
+.file-icon {
+  color: #64748b;
+}
+
+.node-edit-input {
+  font-size: 15px;
+  padding: 4px 8px;
+  border: 2px solid #667eea;
+  border-radius: 4px;
+  outline: none;
+  min-width: 200px;
+}
+
+.node-actions {
+  display: flex;
+  gap: 6px;
+  opacity: 0;
+}
+
+.node-row:hover .node-actions {
+  opacity: 1;
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #475569;
+  transition: all 0.15s ease;
+}
+
+.action-btn:hover {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.add-node-input {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  margin: 4px 0;
+}
+
+.add-node-input input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 2px solid #667eea;
+  border-radius: 6px;
+  outline: none;
+}
+
+.add-node-input button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.add-node-input button:first-of-type {
+  background-color: #667eea;
+  color: white;
+}
+
+.add-node-input button:first-of-type:hover {
+  background-color: #5568d3;
+}
+
+.add-node-input button:last-of-type {
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+.add-node-input button:last-of-type:hover {
+  background-color: #cbd5e1;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
